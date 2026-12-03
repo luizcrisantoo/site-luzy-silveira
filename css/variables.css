@@ -1,0 +1,9 @@
+/* Paleta da Luzy: laranja e chocolate das artes */
+:root {
+  --brand: #c4622d; --brand-strong: #a75226; --brand-deep: #80401d; --gold: #fbe6d4; --accent: #f0a35e; --wine: #2e1a10; --wine-deep: #20120a;
+  --bg-1: #fdfaf8; --bg-2: #fbf1ea; --bg-3: #f4e0d2; --bg-4: #a75226; --bg-5: #8a461f; --bg-6: #80401d; --bg-7: #552b13;
+  --text: #2c211b; --text-muted: #62524a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2dccd; --line: #f3e7de;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
